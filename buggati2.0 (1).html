@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugatti Collection</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9em;
+        }
+
+        nav a:hover {
+            color: #ff3c3c;
+        }
+
+        .container {
+            display: none; /* This hides all pages by default */
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* This logic shows only the active "page" based on the URL link */
+        #home:target, #models:target, #about:target {
+            display: block;
+        }
+
+        /* Shows the Home page by default when you first open the file */
+        #home {
+            display: block;
+        }
+        
+        /* If any other section is targeted, hide the default home block */
+        :target ~ #home:not(:target) {
+            display: none;
+        }
+
+        h2 {
+            color: #002d62;
+            border-left: 5px solid #002d62;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 4px;
+            display: block;
+        }
+
+        .model-card {
+            margin-bottom: 50px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 30px;
+        }
+
+        .model-card:last-child {
+            border-bottom: none;
+        }
+
+        .stats {
+            background: #f9f9f9;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin: 15px 0;
+            display: inline-block;
+        }
+
+        .quote {
+            background-color: #000;
+            color: #fff;
+            padding: 25px;
+            border-right: 8px solid #002d62;
+            font-style: italic;
+            margin-top: 30px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #000;
+            color: #888;
+            font-size: 0.8em;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BUGATTI AUTOMOTIVE</h1>
+        <p>The Ultimate Driving Machine</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#models">All Cars</a>
+        <a href="#about">Information</a>
+    </nav>
+
+    <div id="home" class="container">
+        <h2>Welcome to Excellence</h2>
+        <img src="https://media.licdn.com/dms/image/v2/D4D12AQG3B2l9Tqbxwg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1720960087626?e=2147483647&v=beta&t=CaFSOKs9Mzm1CbsNPkQJFLPakm4ajjxWggpQx_r4pB4" alt="Bugatti Front View">
+        <p>Bugatti combines art with superior technology. Founded by Ettore Bugatti, the brand defines the limits of physics and engineering excellence.</p>
+    </div>
+
+    <div id="models" class="container">
+        <h2>Our Model Lineup</h2>
+        
+        <div class="model-card">
+            <h3>Bugatti Veyron</h3>
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=800" alt="Bugatti Veyron">
+            <div class="stats"><strong>Top Speed:</strong> 407 km/h</div>
+            <p>The first production car to exceed 1,000 HP and the car that redefined the modern hypercar era.</p>
+        </div>
+
+        <div class="model-card">
+            <h3>Bugatti Chiron</h3>
+            <img src="https://images.autox.com/uploads/2024/01/Bugatti-Chiron.jpg" alt="Bugatti Chiron">
+            <div class="stats"><strong>Power:</strong> 1,500 HP</div>
+            <p>The fastest and most powerful road car in Bugatti history, featuring the iconic 8.0L W16 engine.</p>
+        </div>
+
+        <div class="model-card">
+            <h3>Bugatti Bolide</h3>
+            <img src="https://images.unsplash.com/photo-1600712242805-5f78671b24da?auto=format&fit=crop&q=80&w=800" alt="Bugatti Bolide">
+            <div class="stats"><strong>Focus:</strong> Track Performance</div>
+            <p>An experimental track-only hypercar with extreme aerodynamics and a power-to-weight ratio like no other.</p>
+        </div>
+    </div>
+
+    <div id="about" class="container">
+        <h2>The Molsheim Factory</h2>
+        <img src="https://bugatti-newsroom.imgix.net/82e7e76a-36cf-43f3-aee0-7d76b0ff5150/_dsf7735" alt="Bugatti Atelier Molsheim">
+        <p>Founded in 1909 in Molsheim, France. Known as <strong>"The Atelier,"</strong> the factory is where every car is hand-assembled with surgical precision.</p>
+        
+        <div class="quote">
+            "If comparable, it is no longer Bugatti." — Ettore Bugatti
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024 BUGATTI AUTOMOTIVE | Designed for Speed
+    </footer>
+
+</body>
+</html>
